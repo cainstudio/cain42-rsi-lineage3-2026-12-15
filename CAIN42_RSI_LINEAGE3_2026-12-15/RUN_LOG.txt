@@ -1,0 +1,45 @@
+building dev/dev2/val tables
+selection start (dev/dev2 only)
+replicate 8/48
+replicate 16/48
+replicate 24/48
+replicate 32/48
+replicate 40/48
+replicate 48/48
+selection done; all genomes fixed
+test seeds checked against commitments; building test tables
+done
+{
+ "final_outcome": "NO_EFFECT",
+ "outcomes": {
+  "test_D": "NO_EFFECT",
+  "test_L1": "NO_EFFECT",
+  "test_C": "NO_EFFECT"
+ },
+ "test_D_delta": {
+  "H1 S_INHERIT-S_HUMAN": 0.0011,
+  "H2 S_ONLY-NO_INHERIT": -0.0052,
+  "H3 S_INHERIT-S_SHUFFLED": 0.006,
+  "H4 S_INHERIT-RANDOM_96": -0.0075,
+  "H4 S_INHERIT-RANDOM_192": -0.0137,
+  "H5 COLD_LEARNED-COLD_HUMAN": -0.0034,
+  "H6 tier5": 0.0
+ },
+ "test_D_hypotheses": {
+  "H1": false,
+  "H2": false,
+  "H3": false,
+  "H4": false,
+  "H5": false,
+  "H6": false,
+  "H_reg": true
+ },
+ "test_D_p_holm": {
+  "H3": 0.325784,
+  "H1": 1.0,
+  "H2": 1.0,
+  "H4": 1.0
+ }
+}
+wall=109.61s maxrss=47288kB
+rc=0
