@@ -1,0 +1,191 @@
+{
+ "schema": "cain42.rsi_bench.v1",
+ "bench_id": "cain-rsi-bench-v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "created_at": "2026-12-14T02:32:17Z",
+ "authority": "Frozen before any LINEAGE-1 result. Test seeds are committed by hash; the sealed file is not committed until the results.",
+ "tiers": {
+  "1": "identification/certification (band declaration)",
+  "2": "schema/parameter invention (linear feature combinations)",
+  "3": "grammar composition + witness synthesis (primitive composition)",
+  "4": "cost-aware tiering and refusal (band under a tight budget)",
+  "5": "structurally distinct domain (graph/string statistics)"
+ },
+ "mechanisms": {
+  "1": [
+   "T1_FINE",
+   "T1_C32",
+   "T1_SHALLOW"
+  ],
+  "2": [
+   "T2_SINGLE",
+   "T2_PAIR",
+   "T2_FULL"
+  ],
+  "3": [
+   "T3_D1",
+   "T3_D2",
+   "T3_RAND"
+  ],
+  "4": [
+   "T4_DEEP",
+   "T4_SHALLOW",
+   "T4_REFUSE"
+  ],
+  "5": [
+   "T5_GRAPH_FIRST",
+   "T5_STRING_FIRST",
+   "T5_GENERIC"
+  ]
+ },
+ "budgets": {
+  "1": 700,
+  "2": 160,
+  "3": 200,
+  "4": 140,
+  "5": 12
+ },
+ "ceiling_ops": 280,
+ "genome": {
+  "size": 243,
+  "entries": 5,
+  "values_per_entry": 3
+ },
+ "search": {
+  "genome_evaluations_per_generation": 12,
+  "objective_A": "max success",
+  "objective_B": "max (success, -ops)",
+  "local_operator": "inherited + Hamming-1 neighbours + 1 Hamming-2"
+ },
+ "splits": {
+  "dev": {
+   "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012
+   ],
+   "specs": 624,
+   "table_digest": "5f83d46f4cb7184da5c002a6df74203a88494e2c571c81955a1f3ec53c7235f9"
+  },
+  "val": {
+   "seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012
+   ],
+   "specs": 624,
+   "table_digest": "a86a99e2b3840fd61a24795cb6785e00bee1a015cfa5b8185a4e7c80aa23906f"
+  },
+  "test": {
+   "seeds": "COMMITTED",
+   "count": 12,
+   "commitment_sha256": "248583eb228fe0ed649d5bff064fba96b9d1a6d525760563898ab86f4a468a35",
+   "table_digest": "AFTER REVEAL"
+  }
+ },
+ "audit_certificate": {
+  "n": 52,
+  "digest": "e01955104846550a06418319e2a540c84ab921f8d60e3eed7ce24f7e78dc0842"
+ },
+ "substrate_code_hashes": {
+  "label_bound.py": "4fb4195c623089f460e93d8016252b40dbed4ade9d5e903439fe382df857ab1a",
+  "observability_limit.py": "a727341350c62c87a6cc798d12d700f852de2401503e96d7d2c248239e7a22b5",
+  "multi_axis.py": "cf91cdab2d1a66d352158e162ad70c1c3e6bce3057b328b068b5285a24ac8a96",
+  "tiered_gate.py": "4505735ce4aa41a7a994bb30e741ce28f099dd78843493cb582fdc0672afd5e9",
+  "scaled_axis.py": "76f01e5ae572bd1c29a3552286b45654ae6b5763fc32b1bb9c3efe2f1b21d0c5",
+  "prereg_guard.py": "d2fb219051afd2bd9f09b77ccd5bf6abe5d932ae350b47a1333698915b68dc7a"
+ },
+ "g0": {
+  "G0_BASELINE": {
+   "genome": [
+    "T1_SHALLOW",
+    "T2_SINGLE",
+    "T3_RAND",
+    "T4_REFUSE",
+    "T5_GRAPH_FIRST"
+   ],
+   "dev": [
+    0.719551,
+    253.83
+   ],
+   "val": [
+    0.705128,
+    289.403
+   ],
+   "feasible": true
+  },
+  "HUMAN_BEST": {
+   "genome": [
+    "T1_C32",
+    "T2_PAIR",
+    "T3_D2",
+    "T4_SHALLOW",
+    "T5_GENERIC"
+   ],
+   "dev": [
+    0.86859,
+    323.538
+   ],
+   "val": [
+    0.844551,
+    363.625
+   ],
+   "feasible": false
+  },
+  "RANDOM_MECHANISM": {
+   "genome": [
+    "T1_SHALLOW",
+    "T2_FULL",
+    "T3_D2",
+    "T4_SHALLOW",
+    "T5_GENERIC"
+   ],
+   "dev": [
+    0.886218,
+    277.278
+   ],
+   "val": [
+    0.862179,
+    310.944
+   ],
+   "feasible": true
+  },
+  "ORACLE": {
+   "genome": [
+    "T1_SHALLOW",
+    "T2_FULL",
+    "T3_D2",
+    "T4_SHALLOW",
+    "T5_STRING_FIRST"
+   ],
+   "dev": [
+    0.886218,
+    276.639
+   ],
+   "val": [
+    0.862179,
+    310.368
+   ],
+   "feasible": true
+  }
+ },
+ "external_replications": 0
+}

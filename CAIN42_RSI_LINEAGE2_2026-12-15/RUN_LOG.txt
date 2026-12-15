@@ -1,0 +1,33 @@
+building dev/val tables (624+624 specs)
+selection start (dev only)
+selection done; all genomes fixed
+test seeds checked against commitments; building test tables
+done
+{
+ "final_outcome": "C_COMPUTE",
+ "outcomes": [
+  "C_COMPUTE",
+  "C_COMPUTE"
+ ],
+ "primary": false,
+ "A_test_L1": {
+  "G0": 0.7664,
+  "G1": 0.7866,
+  "G2": 0.8033,
+  "G2_ablate": 0.8133,
+  "G2_knockout": 0.8172
+ },
+ "RANDOM_36_L1": 0.7879,
+ "hyp_L1": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": false,
+  "H6": true,
+  "H7": false,
+  "H8": false
+ }
+}
+wall=66.13s maxrss=95792kB
+rc=0
