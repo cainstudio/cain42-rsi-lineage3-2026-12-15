@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 **Verdict: `NO_EFFECT`** (preregistered, RFC-3161 timestamped, 48 replicates, fresh protected split) ·
-**External replications: 0** · Organization: FIRME AI CORPORATION
+**External verification of this repository: open** · Organization: FIRME AI CORPORATION
 
 RSI-LINEAGE-2 showed generations compound but inheritance was not causal (`C_COMPUTE`). LINEAGE-3
 asked whether the **search strategy itself** can be inherited and improved. It cannot, here:
@@ -35,3 +35,6 @@ Dev-only smoke run before freezing (numbers + the `NO_EFFECT` prediction are in 
 No Ed25519 signature (CAIN signing key unavailable on the executing node). Holm family H1–H4;
 H5 uses its own permutation test. Seals are integrity evidence, not scientific truth.
 Independent replications are counted only for unaffiliated replays — please report in Discussions.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
